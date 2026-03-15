@@ -1,0 +1,964 @@
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+img {
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  font-size: 20px;
+  list-style-type: none;
+}
+body {
+  font-family: "Be Vietnam Pro", sans-serif;
+}
+button {
+  border: none;
+  border-radius: 62px;
+}
+.container {
+  width: 90%;
+  margin: auto;
+}
+/* heading section */
+.heading-sing-up {
+  text-align: center;
+  padding: 9px 0;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.heading-sing-up p {
+  color: white;
+}
+.heading-sing-up a {
+  text-decoration: underline solid white 1px;
+}
+.heading-icon {
+  transform: translateX(667px);
+}
+/*  heading navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 65px;
+}
+.head-logo {
+  font-size: 50px;
+  font-weight: 900;
+}
+.navbar-list {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  gap: 24px;
+}
+.navbar-list a:nth-child(1) {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.navbar-list svg {
+  width: 20px;
+  height: 20px;
+}
+.navbar-src-btn {
+  padding: 12px 16px;
+  width: 47%;
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  gap: 12px;
+  color: #00000066;
+}
+.navbar-svg {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.navbar-svg svg {
+  width: 30px;
+  height: 30px;
+}
+/* heading end  */
+/* start main */
+.main-head-section {
+  background-color: #f2f0f1;
+  margin-top: 24px;
+}
+.main-head {
+  display: flex;
+}
+.main-head-content {
+  width: 50%;
+  padding: 90px 0 80px 0;
+}
+.main-head-content h2 {
+  font-size: 52px;
+  font-weight: 900;
+}
+.main-head-content p {
+  margin: 22px 0;
+  color: #00000099;
+}
+.main-head-content button {
+  padding: 16px 54px;
+  background-color: black;
+  color: white;
+  margin-bottom: 42px;
+}
+.hero-stats {
+  display: flex;
+}
+.hero-stats div:nth-child(even) {
+  margin: 0 32px;
+  border-left: solid 0.1px #0000001a;
+  border-right: solid 0.1px #0000001a;
+}
+.hero-stats h3 {
+  font-size: 50px;
+}
+.hero-stats span {
+  color: #00000099;
+}
+.main-head-imgs {
+  display: flex;
+  width: 50%;
+  height: 628px;
+  position: relative;
+  overflow: hidden;
+}
+.main-head-img {
+  width: 100%;
+}
+.main-head-img img {
+  width: 72%;
+  height: 838px;
+}
+.small-star {
+  position: absolute;
+  top: 290px;
+  left: 50px;
+}
+.big-star {
+  top: 75px;
+  left: 500px;
+  position: absolute;
+}
+.clothes-name-section {
+  background-color: black;
+}
+.clothes-name {
+  display: flex;
+  gap: 106px;
+  padding: 45px 0;
+}
+.new-arrivals-head {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 72px 0;
+}
+.new-arrivals-head h2 {
+  font-size: 40px;
+}
+.new-arrivals {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+.new-arrivals-svgs {
+  display: flex;
+  gap: 13px;
+}
+.new-arrivals-svgs svg {
+  width: 16px;
+  height: 16px;
+}
+.new-arrivals-svgs p {
+  font-size: 16px;
+}
+.new-arrivals-svgs span {
+  color: #00000099;
+}
+.new-arrivals-svg {
+  display: flex;
+  align-items: center;
+  gap: 5.31px;
+}
+.Skinny-prezis {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.clothes-img {
+  width: calc(100% / 4 - 20px);
+  margin-right: 20px;
+}
+.clothes-img img {
+  border-radius: 20px;
+}
+.clothes-prezis {
+  width: calc(100% / 4 - 20px);
+  margin-right: 20px;
+}
+.clothes-prezis p:nth-child(1) {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 10px 0 8.26px 0;
+}
+.clothes-prezis p:nth-of-type(2) {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 8.26px;
+}
+.Skinny-prezis span {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 8.26px;
+}
+.Skinny-prezis span:nth-child(2) {
+  color: rgba(0, 0, 0, 0.4);
+  text-decoration: line-through;
+}
+.Skinny-prezis span:nth-child(3) {
+  color: red;
+  padding: 6px 14px;
+  font-size: 14px;
+  border-radius: 62px;
+  background-color: rgba(255, 51, 51, 0.1);
+}
+.new-arrivals-btn button {
+  padding: 16px 54px;
+  background-color: white;
+  border-radius: 62px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  margin-top: 36px;
+}
+.hr {
+  height: 1px;
+  margin: 64px auto;
+  background-color: rgba(0, 0, 0, 0.1);
+  width: 90%;
+}
+.dress-style-section {
+  margin: 80px 0;
+}
+.dress-content {
+  border-radius: 40px;
+  padding: 70px 0;
+  background: #f0f0f0;
+}
+.dress-head {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.dress-head h2 {
+  font-size: 48px;
+  margin-bottom: 50px;
+}
+.dress-imgs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.dress-casual {
+  overflow: hidden;
+  width: 27%;
+  height: 284px;
+  border-radius: 20px;
+}
+.dress-casual img {
+  transform: rotate(360deg) scaleX(-1);
+  width: 134%;
+  height: 31vh;
+}
+.dress-formal {
+  overflow: hidden;
+  width: 55%;
+  height: 284px;
+  border-radius: 20px;
+}
+.dress-formal img {
+  width: 182%;
+  height: 71vh;
+}
+.dress-party {
+  overflow: hidden;
+  width: 55%;
+  height: 341px;
+  border-radius: 20px;
+}
+.dress-party img {
+  height: 40vh;
+}
+.dress-gym {
+  overflow: hidden;
+  width: 29%;
+  height: 341px;
+  border-radius: 20px;
+}
+.dress-gym img {
+  height: 49vh;
+}
+.dress-imgs div {
+  position: relative;
+}
+.dress-imgs p {
+  position: absolute;
+  font-size: 36px;
+  font-weight: 800;
+  top: 30px;
+  left: 30px;
+}
+.customers-section {
+  padding-bottom: 80px;
+}
+.customers-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.customers-head-icon {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.customers-head-icon svg {
+  width: 16px;
+  height: 16px;
+}
+.customers-head h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+.customers-cards {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  gap: 20px;
+  position: relative;
+}
+.customers-card {
+  border-radius: 20px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 28px 32px;
+  margin-bottom: 80px;
+}
+.customers-card p {
+  font-size: 20px;
+  color: #00000099;
+}
+.card-1 {
+  position: absolute;
+  top: 0;
+  left: -380px;
+  filter: blur(2px);
+}
+.card-5 {
+  position: absolute;
+  top: 0;
+  right: -380px;
+  filter: blur(2px);
+}
+.customers-icon {
+  display: flex;
+  align-items: center;
+  gap: 6.49px;
+}
+.customers-name {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.customers-name p {
+  color: black;
+  font-size: 20px;
+  font-weight: 800;
+  margin: 15px 0 12px 0;
+}
+/* main end */
+/* footer start */
+.footer {
+  background-color: #f0f0f0;
+}
+.footer-stay-setion {
+  position: relative;
+  margin-bottom: 50px;
+}
+.footer-stay {
+  display: flex;
+  padding: 36px 64px;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px;
+  background: #000;
+  position: absolute;
+  top: -90px;
+  left: 90px;
+}
+.footer-stay h2 {
+  color: white;
+  font-size: 40px;
+  font-weight: 900;
+}
+.form-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+.input-email {
+  position: relative;
+}
+.input-email input {
+  width: 349px;
+  border: none;
+  border-radius: 62px;
+  background: #fff;
+  padding: 12px 55px;
+}
+.input-email svg {
+  position: absolute;
+  top: 8px;
+  left: 20px;
+}
+.input-btn input {
+  width: 349px;
+  border: none;
+  border-radius: 62px;
+  background: #fff;
+  padding: 12px 55px;
+  cursor: pointer;
+}
+.footer-about-section {
+  padding-top: 140px;
+}
+.footer-about {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+}
+.footer-content h3 {
+  font-size: 34px;
+  font-weight: 900;
+}
+.footer-content p {
+  color: #00000099;
+  font-size: 16px;
+  margin: 25px 0 35px 0;
+}
+.footer-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.footer-icons div {
+  font-size: 25px;
+}
+.footer-list li {
+  margin-bottom: 26px;
+  color: #00000099;
+}
+.footer-list li:nth-child(1) {
+  color: black;
+  text-transform: uppercase;
+}
+.footer-hr {
+  height: 1px;
+  margin: 50px auto 25px;
+  background-color: rgba(0, 0, 0, 0.1);
+  width: 90%;
+}
+.footer-end {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-end p {
+  font-size: 16px;
+  color: #00000099;
+  margin-bottom: 50px;
+}
+.sosial-media {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.sosial-media svg {
+  margin-bottom: 50px;
+}
+/* footer end */
+/* animation start */
+
+/* @media ( max-width:1440px){
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+img {
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+ul {
+  list-style-type: none;
+}
+body {
+  font-family: "Be Vietnam Pro", sans-serif;
+}
+button {
+  border: none;
+  border-radius: 62px;
+}
+.container {
+  width: 90%;
+  margin: auto;
+}
+.heading-sing-up {
+  text-align: center;
+  padding: 9px 0;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.heading-sing-up p {
+  color: white;
+}
+.heading-sing-up a {
+  text-decoration: underline solid white 1px;
+}
+.heading-icon {
+  transform: translateX(447px);
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.head-logo {
+  font-size: 50px;
+}
+.navbar-list {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.navbar-list a:nth-child(1) {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.navbar-src-btn {
+  padding: 12px 16px;
+  width: 579px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #00000066;
+}
+.navbar-svg {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.main-head-section {
+  background-color: #f2f0f1;
+  margin-top: 24px;
+}
+.main-head {
+  display: flex;
+}
+.main-head-content {
+  width: 50%;
+  padding: 100px 0;
+}
+.main-head-content h2 {
+  font-size: 52px;
+  font-weight: 900;
+}
+.main-head-content p {
+  margin: 22px 0;
+  color: #00000099;
+}
+.main-head-content button {
+  padding: 16px 54px;
+  background-color: black;
+  color: white;
+  margin-bottom: 42px;
+}
+.hero-stats {
+  display: flex;
+}
+.hero-stats div:nth-child(even) {
+  margin: 0 32px;
+  border-left: solid 0.1px #0000001a;
+  border-right: solid 0.1px #0000001a;
+}
+.hero-stats h3 {
+  font-size: 50px;
+}
+.hero-stats span {
+  color: #00000099;
+}
+.main-head-imgs {
+  display: flex;
+  width: 50%;
+  height: 628px;
+  position: relative;
+  overflow: hidden;
+}
+.main-head-img {
+  width: 100%;
+}
+.main-head-img img {
+  height: 192vh;
+}
+.small-star {
+  position: absolute;
+  top: 290px;
+  left: 50px;
+}
+.big-star {
+  top: 75px;
+  left: 500px;
+  position: absolute;
+}
+.clothes-name-section {
+  background-color: black;
+}
+.clothes-name {
+  display: flex;
+  gap: 106px;
+  padding: 45px 0;
+}
+.new-arrivals-head {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 72px 0;
+}
+.new-arrivals-head h2 {
+  font-size: 40px;
+}
+.new-arrivals {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+}
+.new-arrivals-svgs {
+  display: flex;
+  gap: 13px;
+}
+.new-arrivals-svgs svg {
+  width: 16px;
+  height: 16px;
+}
+.new-arrivals-svgs p {
+  font-size: 16px;
+}
+.new-arrivals-svgs span {
+  color: #00000099;
+}
+.new-arrivals-svg {
+  display: flex;
+  align-items: center;
+  gap: 5.31px;
+}
+.Skinny-prezis {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.clothes-img {
+  width: calc(100% / 4 - 20px);
+  margin-right: 20px;
+}
+.clothes-img img {
+  border-radius: 20px;
+}
+.clothes-prezis {
+  width: calc(100% / 4 - 20px);
+  margin-right: 20px;
+}
+.clothes-prezis p:nth-child(1) {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 10px 0 8.26px 0;
+}
+.clothes-prezis p:nth-of-type(2) {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 8.26px;
+}
+.Skinny-prezis span {
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 8.26px;
+}
+.Skinny-prezis span:nth-child(2) {
+  color: rgba(0, 0, 0, 0.4);
+  text-decoration: line-through;
+}
+.Skinny-prezis span:nth-child(3) {
+  color: red;
+  padding: 6px 14px;
+  font-size: 14px;
+  border-radius: 62px;
+  background-color: rgba(255, 51, 51, 0.1);
+}
+.new-arrivals-btn button {
+  padding: 16px 54px;
+  background-color: white;
+  border-radius: 62px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  margin-top: 36px;
+}
+.hr {
+  height: 1px;
+  margin: 64px auto;
+  background-color: rgba(0, 0, 0, 0.1);
+  width: 90%;
+}
+.dress-style-section {
+  margin: 80px 0;
+}
+.dress-content {
+  border-radius: 40px;
+  padding: 70px 0;
+  background: #f0f0f0;
+}
+.dress-head {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.dress-head h2 {
+  font-size: 48px;
+  margin-bottom: 50px;
+}
+.dress-imgs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.dress-imgs img {
+  border-radius: 20px;
+}
+.dress-imgs div {
+  position: relative;
+}
+.dress-imgs p {
+  position: absolute;
+  font-size: 36px;
+  font-weight: 800;
+  top: 30px;
+  left: 30px;
+}
+.customers-section{
+  padding-bottom: 80px;
+}
+.customers-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.customers-head-icon {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.customers-head-icon svg {
+  width: 16px;
+  height: 16px;
+}
+.customers-head h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+.customers-cards {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  gap: 20px;
+  position: relative;
+}
+.customers-card {
+  width: 400px;
+  border-radius: 20px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  padding: 28px 32px;
+  margin-bottom: 80px;
+}
+.customers-card p {
+  color: #00000099;
+}
+.card-1 {
+  position: absolute;
+  top: 0;
+  left: -281px;
+  filter: blur(2px);
+}
+.card-5 {
+  position: absolute;
+  top: 0;
+  right: 0;
+  filter: blur(2px);
+  transform: translateX(281px);
+}
+.customers-icon {
+  display: flex;
+  align-items: center;
+  gap: 6.49px;
+}
+.customers-name {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.customers-name p {
+  color: black;
+  font-size: 20px;
+  font-weight: 800;
+  margin: 15px 0 12px 0;
+}
+.footer{
+  background-color: #F0F0F0;
+}
+.footer-stay-setion{
+  position: relative;
+  margin-bottom: 50px;
+}
+.footer-stay {
+  display: flex;
+  padding: 36px 64px;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px;
+  background: #000;
+  position: absolute;
+  top: -90px;
+  left: 90px;
+}
+.footer-stay h2 {
+  color: white;
+  font-size: 40px;
+  font-weight: 900;
+}
+.form-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+.input-email {
+  position: relative;
+}
+.input-email input {
+  width: 349px;
+  border: none;
+  border-radius: 62px;
+  background: #fff;
+  padding: 12px 55px;
+}
+.input-email svg {
+  position: absolute;
+  top: 8px;
+  left: 20px;
+}
+.input-btn input {
+  width: 349px;
+  border: none;
+  border-radius: 62px;
+  background: #fff;
+  padding: 12px 55px;
+  cursor: pointer;
+}
+.footer-about-section{
+  padding-top:140px ;
+}
+.footer-about{
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+}
+.footer-content h3{
+  font-size: 34px;
+  font-weight: 900;
+}
+.footer-content p{
+  color: #00000099;
+  font-size: 14px;
+  margin: 25px 0 35px 0;
+}
+.footer-icons{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.footer-icons div{
+  font-size: 25px;
+}
+.footer-list li{
+ margin-bottom: 26px;
+ color: #00000099;
+}
+.footer-list li:nth-child(1){
+  color: black;
+  text-transform: uppercase;
+}
+.footer-hr{
+  height: 1px;
+  margin: 50px auto 25px;
+  background-color: rgba(0, 0, 0, 0.1);
+  width: 90%;
+}
+.footer-end{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-end p{
+  font-size: 14px;
+  color: #00000099;
+  margin-bottom: 88px;
+}
+.sosial-media{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.sosial-media svg{
+  margin-bottom: 88px;
+}
+} */
