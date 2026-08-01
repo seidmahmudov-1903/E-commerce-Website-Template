@@ -1,7 +1,5 @@
 # 🛍️ E-Commerce Web Application
 
-![E-commerce Preview](https://via.placeholder.com/1200x600?text=E-commerce+Layih%C9%99si+Ekran+G%C3%B6r%C3%BCnt%C3%BCs%C3%BC)
-
 > **Canlı Baxış:** [ecommerce-said.netlify.app](https://ecommerce-said.netlify.app/)
 
 Bu layihə istifadəçilərə məhsulları kəşf etmək, detallarına baxmaq və səbətə əlavə edib alış-verişi tamamlamaq imkanı verən müasir bir frontend tətbiqidir. Təmiz interfeys və sürətli istifadəçi təcrübəsi prioritet olaraq götürülmüşdür.
